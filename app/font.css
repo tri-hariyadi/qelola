@@ -1,0 +1,143 @@
+@utility font-regular {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 400;
+}
+
+@utility font-mid {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 500;
+}
+
+@utility font-smbold {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 600;
+}
+
+@utility headline-lg-smbold {
+  @apply font-smbold;
+  font-size: 40px;
+
+  /*@media (min-width: 768px) {*/
+  /*  font-size: 32px;*/
+  /*}*/
+
+  /*@media (min-width: 1024px) {*/
+  /*  font-size: 40px;*/
+  /*}*/
+}
+
+@utility headline-md-smbold {
+  @apply font-smbold;
+  font-size: 36px;
+}
+
+@utility headline-sm-smbold {
+  @apply font-smbold;
+  font-size: 32px;
+}
+
+/* ==================================== TITLE ==================================== */
+@utility title-sm-reg {
+  @apply font-regular;
+  font-size: 16px;
+}
+@utility title-sm-mid {
+  @apply font-mid;
+  font-size: 16px;
+}
+@utility title-sm-smbold {
+  @apply font-smbold;
+  font-size: 16px;
+}
+
+@utility title-md-reg {
+  @apply font-regular;
+  font-size: 20px;
+}
+@utility title-md-mid {
+  @apply font-mid;
+  font-size: 20px;
+}
+@utility title-md-smbold {
+  @apply font-smbold;
+  font-size: 20px;
+}
+
+@utility title-lg-reg {
+  @apply font-regular;
+  font-size: 24px;
+}
+@utility title-lg-mid {
+  @apply font-mid;
+  font-size: 24px;
+}
+@utility title-lg-smbold {
+  @apply font-smbold;
+  font-size: 24px;
+}
+
+@utility title-xl-reg {
+  @apply font-regular;
+  font-size: 28px;
+}
+@utility title-xl-mid {
+  @apply font-mid;
+  font-size: 28px;
+}
+@utility title-xl-smbold {
+  @apply font-smbold;
+  font-size: 28px;
+}
+
+/* ==================================== BODY ==================================== */
+@utility body-xs-reg {
+  @apply font-regular;
+  font-size: 8px;
+}
+@utility body-xs-mid {
+  @apply font-mid;
+  font-size: 8px;
+}
+@utility body-xs-smbold {
+  @apply font-smbold;
+  font-size: 8px;
+}
+
+@utility body-sm-reg {
+  @apply font-regular;
+  font-size: 10px;
+}
+@utility body-sm-mid {
+  @apply font-mid;
+  font-size: 10px;
+}
+@utility body-sm-smbold {
+  @apply font-smbold;
+  font-size: 10px;
+}
+
+@utility body-md-reg {
+  @apply font-regular;
+  font-size: 12px;
+}
+@utility body-md-mid {
+  @apply font-mid;
+  font-size: 12px;
+}
+@utility body-md-smbold {
+  @apply font-smbold;
+  font-size: 12px;
+}
+
+@utility body-lg-reg {
+  @apply font-regular;
+  font-size: 14px;
+}
+@utility body-lg-mid {
+  @apply font-mid;
+  font-size: 14px;
+}
+@utility body-lg-smbold {
+  @apply font-semibold;
+  font-size: 14px;
+}

@@ -13,13 +13,30 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
     "plugins": [
       {
         "name": "next"
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@actions/*": ["./backend/actions/*"],
+      "@application/*": ["./backend/application/*"],
+      "@components/*": ["./backend/components/*"],
+      "@app/*": ["./backend/container/*"],
+      "@constants/*": ["./backend/constants/*"],
+      "@domain/*": ["./backend/domain/*"],
+      "@infra/*": ["./backend/infrastructure/*"],
+      "@lib/*": ["./backend/lib/*"],
+      "@presentation/*": ["./backend/presentation/*"],
+      "@/types/*": ["./backend/types/*"],
+      "@qelolafin/*": ["./backend/modules/qelolafin/*"],
+
+      "@client/*": ["./client/*"],
+      "@client/data/*": ["./client/lib/data/*"],
+      "@uicomponents/*": ["./components/ui/*"]
     }
   },
   "include": [
@@ -28,7 +45,8 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "**/*.mts",
+    "./backend/**/*"
   ],
   "exclude": ["node_modules"]
 }
